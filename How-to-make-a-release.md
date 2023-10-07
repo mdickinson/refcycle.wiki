@@ -12,7 +12,7 @@ Assuming that the package is in a ready-to-release state:
 
 - Push the tag to GitHub with `git push --tags`
 
-- Edit the GitHub release on the [Releases](https://github.com/enthought/refcycle/releases) page. The release notes should be edited to match those in the tag message.
+- Edit the GitHub release on the [Releases](https://github.com/mdickinson/refcycle/releases) page. The release notes should be edited to match those in the tag message.
 
 - Publish the release on GitHub. This should automatically trigger wheel and sdist builds and uploads to PyPI.
 
